@@ -86,7 +86,7 @@
                 "open_issues": 385,
                 "owner": "microsoft",
                 "repo": "BitNet",
-                "stars": 42508,
+                "stars": 42526,
                 "topics": []
               },
               "first_seen": "2026-11-12T02:52:32.326Z"
@@ -131,11 +131,11 @@
                 "id": 612354784,
                 "language": "C++",
                 "license": "MIT",
-                "last_commit": "2026-11-28T03:16:30Z",
-                "open_issues": 2667,
+                "last_commit": "2026-11-29T00:27:00Z",
+                "open_issues": 2684,
                 "owner": "ggml-org",
                 "repo": "llama.cpp",
-                "stars": 136465,
+                "stars": 136518,
                 "topics": [
                   "ggml"
                 ]
@@ -158,7 +158,7 @@
                 "open_issues": 369,
                 "owner": "mlc-ai",
                 "repo": "mlc-llm",
-                "stars": 23413,
+                "stars": 23408,
                 "topics": [
                   "language-model",
                   "llm",
@@ -180,11 +180,11 @@
                 "id": 463628495,
                 "language": "Python",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-28T02:14:55Z",
-                "open_issues": 1470,
+                "last_commit": "2026-11-29T02:15:35Z",
+                "open_issues": 1469,
                 "owner": "pytorch",
                 "repo": "executorch",
-                "stars": 5198,
+                "stars": 5199,
                 "topics": [
                   "deep-learning",
                   "embedded",
@@ -209,11 +209,11 @@
                 "id": 851997597,
                 "language": "C++",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-27T23:01:38Z",
-                "open_issues": 3596,
+                "last_commit": "2026-11-29T01:48:57Z",
+                "open_issues": 3608,
                 "owner": "google-ai-edge",
                 "repo": "LiteRT",
-                "stars": 3625,
+                "stars": 3627,
                 "topics": []
               },
               "first_seen": "2026-11-14T02:17:48.872Z"
@@ -230,11 +230,11 @@
                 "id": 724854743,
                 "language": "C++",
                 "license": "MIT",
-                "last_commit": "2026-11-28T02:29:11Z",
-                "open_issues": 117,
+                "last_commit": "2026-11-29T01:50:26Z",
+                "open_issues": 102,
                 "owner": "ml-explore",
                 "repo": "mlx",
-                "stars": 29312,
+                "stars": 29322,
                 "topics": [
                   "mlx"
                 ]
@@ -254,10 +254,10 @@
                 "language": "C++",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-27T08:20:46Z",
-                "open_issues": 112,
+                "open_issues": 122,
                 "owner": "alibaba",
                 "repo": "MNN",
-                "stars": 16638,
+                "stars": 16649,
                 "topics": [
                   "arm",
                   "convolution",
@@ -287,7 +287,7 @@
                 "language": "JavaScript",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-27T17:19:17Z",
-                "open_issues": 308,
+                "open_issues": 309,
                 "owner": "huggingface",
                 "repo": "transformers.js",
                 "stars": 16461,
@@ -312,11 +312,11 @@
                 "id": 679366051,
                 "language": "Python",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-28T02:59:46Z",
-                "open_issues": 2068,
+                "last_commit": "2026-11-29T02:55:27Z",
+                "open_issues": 2076,
                 "owner": "NVIDIA",
                 "repo": "TensorRT-LLM",
-                "stars": 15146,
+                "stars": 15153,
                 "topics": [
                   "blackwell",
                   "cuda",
@@ -350,7 +350,7 @@
                 "open_issues": 93,
                 "owner": "tensorflow",
                 "repo": "tflite-micro",
-                "stars": 3169,
+                "stars": 3171,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:04:37.797Z"
@@ -384,7 +384,7 @@
                 "open_issues": 197,
                 "owner": "mit-han-lab",
                 "repo": "llm-awq",
-                "stars": 3668,
+                "stars": 3667,
                 "topics": []
               },
               "first_seen": "2026-11-12T02:52:32.326Z"
@@ -436,7 +436,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T03:50:23.690Z",
+    "last_updated": "2026-11-29T02:59:26.152Z",
     "original_repository_info": {
       "archived": false,
       "description": "Resources of our survey paper \"Optimizing Edge AI: A Comprehensive Survey on Data, Model, and System Strategies\" and \"Cognitive Edge Computing: A Comprehensive Survey on Optimizing Large Models and AI Agents for Pervasive Deployment\"",
@@ -444,7 +444,7 @@
       "id": 590725817,
       "language": "Python",
       "license": "NOASSERTION",
-      "last_commit": "2026-11-18T09:28:23Z",
+      "last_commit": "2026-11-28T09:30:01Z",
       "open_issues": 3,
       "owner": "wangxb96",
       "repo": "Awesome-EdgeAI",
@@ -465,7 +465,7 @@
         "tiny-ml"
       ]
     },
-    "original_repository_sha": "d677e636f58f2cf2131c3ba273c30ebe2c84126c",
+    "original_repository_sha": "f3dedfa5365691ed8997e9c56ec088fe402b0004",
     "enhanced_repository": "enhansome/enhansome-Awesome-EdgeAI",
     "enhanced_repository_description": null,
     "title": "Awesome Edge AI with stars"
